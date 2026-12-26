@@ -2,7 +2,7 @@
 
 **Project & architecture design · AI/ML research · Interactive systems**
 
-I'm a Computer Science student and builder designing projects and system architectures, from concept to interactive applications. My work brings together Python, AI/ML research, interactive AI systems and security.
+I'm a Computer Science student and builder designing projects and system architectures, from concept to interactive applications. My work brings together Python, AI/ML research, interactive AI systems and security. I also design **websites and web applications**, using **React** and **MongoDB**.
 
 My research interests include interpretability and multilingual LLMs. I'm also the founder of MIVTECH.
 
