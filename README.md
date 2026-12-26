@@ -1,8 +1,10 @@
 # Hi, I'm Mushahid Hussain 👋
 
-**Full-stack apps · machine learning · interactive interfaces**
+**Project & architecture design · AI/ML research · Interactive systems**
 
-I'm a fifth-semester Computer Science student exploring full-stack development, interactive interfaces and machine learning through practical projects.
+I'm a Computer Science student and builder designing projects and system architectures, from concept to interactive applications. My work brings together Python, AI/ML research, interactive AI systems and security.
+
+My research interests include interpretability and multilingual LLMs. I'm also the founder of MIVTECH.
 
 ## Featured projects
 
